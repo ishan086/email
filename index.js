@@ -50,7 +50,7 @@ async function main() {
 
         // Example usage
         await sendEmail(auth, {
-            to: 'ishan086@gmail.com', // CHANGE THIS
+            to: 'test@gmail.com', // CHANGE THIS
             subject: 'Hello from Node.js Gmail API',
             body: '<h1>Test Email</h1><p>This email was sent using the Gmail API from a Node.js app!</p>',
         });
